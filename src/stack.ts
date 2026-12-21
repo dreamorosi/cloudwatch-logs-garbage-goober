@@ -690,7 +690,7 @@ class LogGroupCleanerStack extends Stack {
       ...props,
       // non-overridable props
       functionName: fnName,
-      runtime: Runtime.NODEJS_24_X,
+      runtime: Runtime.NODEJS_26_X,
       handler: `${handlerBasename}.handler`,
       code: new TypeScriptCode(entry, {
         buildOptions: {
