@@ -32,7 +32,7 @@
     "aws-cdk": "^2.1150.0",
     "aws-sdk-client-mock": "^4.1.0",
     "aws-sdk-client-mock-vitest": "^8.0.0",
-    "cdk-nag": "^3.0.2",
+    "cdk-nag": "^3.1.0",
     "esbuild": "^0.28.2",
     "husky": "^9.1.7",
     "lint-staged": "^17.4.1",
